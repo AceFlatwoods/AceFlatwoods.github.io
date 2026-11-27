@@ -36,8 +36,22 @@ h2{
   margin: 0;
 }
 
+figure{
+  margin: 2rem 0;
+}
+
+figcaption{
+  margin: 0.5rem 0 0 0;
+  text-align: center;
+  font-size: small;
+}
+
 .bold{
   font-weight: bold;
+}
+
+.italics{
+  font-style: italic;
 }
 
 .center-txt{
@@ -58,6 +72,12 @@ h2{
 
 .section-title{
   margin: 0 auto 7vh auto;
+}
+
+.image-contained{
+  width: 100%;
+  object-fit: contain;
+  border: 1px solid var(--secondary-color);
 }
 
 #welcome-section{
@@ -209,7 +229,7 @@ color: var(--secondary-color);
     padding: 1.5vw;
     font-size: 4cqw;
   }
-  
+
   .nav-list{
   width: 100%;
   margin-right: 0;
