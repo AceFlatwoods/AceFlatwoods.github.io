@@ -40,12 +40,21 @@ h2{
   font-weight: bold;
 }
 
+.center-txt{
+  text-align: center;
+}
+
+
 .padded{
   padding: 0 1rem;
 }
 
 .alice{
   color: aliceblue !important;
+}
+
+.prismarine{
+  color: var(--tertiary-color) !important;
 }
 
 .section-title{
