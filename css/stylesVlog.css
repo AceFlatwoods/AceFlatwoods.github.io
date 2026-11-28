@@ -36,6 +36,11 @@ h2{
   margin: 0;
 }
 
+ol li::marker {
+  color: var(--tertiary-color);
+  font-weight: bold; /* Optional */
+}
+
 figure{
   margin: 2rem 0;
 }
