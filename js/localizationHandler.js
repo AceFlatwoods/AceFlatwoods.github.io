@@ -68,6 +68,7 @@
 				el.classList.add('active');
                 
 				const attr = el.getAttribute('language');
+                console.log(`Changed to ${attr}`);
 
                 // Pain
                 // textContent if it's a raw string, innerHTML if it has HTML code in the string, remember to use \"

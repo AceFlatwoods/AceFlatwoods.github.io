@@ -50,9 +50,12 @@ br seems to be on a gray area though, still, don't overuse it
         <h2 localizer="BY">By: Ace Flatwoods</h2>
         <h3 localizer="LANGUAGE_PICK">-. Choose a language .-</h3>
         <div class="langWrap">
-          <a href="#" language='english' class="active language-btn">EN</a>
+          <!-- As a reminder, the localizationHandler is getting the language atribute from whichever one has the active class 
+           Afterwards it sends it over to the keys and it gets the ones from the language it called for-->
+          <a href="#" language='english' class="active language-btn">EN</a> 
           <a href="#" language='spanish' class="language-btn">ES</a>
         </div>
+        <p extraphrases="RANDOMPHRASE" class="random-phrases">Random Phrase Goes Here</p> <!-- Special class because of some margin problems with langWrap up there -->
       </div>
     </section>
   </header>
@@ -155,12 +158,13 @@ br seems to be on a gray area though, still, don't overuse it
     </section>
 
   <footer class="footer">
-    <p localizer="FOOTER_TEXT">Showcake<sup>V8.1</sup> - Made by Ace Flatwoods - Started on 10/04/2026</p>
+    <p localizer="FOOTER_TEXT">Showcake<sup>V9</sup> - Made by Ace Flatwoods - Started on 10/04/2026</p>
   </footer>
 
   <!-- JS Scripts go here -->
   <script src="js\localizationKeys.js"></script>
   <script src="js\localizationHandler.js"></script>
+  <script src="js\randomizerText.js"></script>
   </body>
 
 
