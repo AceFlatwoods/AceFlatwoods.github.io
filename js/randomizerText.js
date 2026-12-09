@@ -58,10 +58,16 @@ link.forEach(el => {
 
         // It took me a rather long time to arrive to the conclusion that an if would be better suited for this and that you cannot concatenate a string to a variable and expect it to act like a variable
         if (attr == "english"){
+            const audioEN = new Audio('assets/audio/JingleEN.mp3');
+            audioEN.volume = 0.02;
+            audioEN.play();
             const randomPhraseNumber = Math.floor(Math.random() * 21) + 1; // Change this, remember it starts counting from [0]
             const selectedPhrase = phrasesenglish[randomPhraseNumber];
             randomPhrase.innerHTML = selectedPhrase; 
         }else{
+            const audioES = new Audio('assets/audio/JingleES.mp3');
+            audioES.volume = 0.01;
+            audioES.play();
             const randomPhraseNumber = Math.floor(Math.random() * 12) + 1;
             const selectedPhrase = phrasesspanish[randomPhraseNumber];
             randomPhrase.innerHTML = selectedPhrase; 

@@ -4,6 +4,7 @@ TO DO:
 Can be done at this point in time:
 RSS
 Updates page (Like, a section when pressing the "Showcake Vx.x" that's on the bottom of the page)
+Randomizer for blog pages
 
 
 

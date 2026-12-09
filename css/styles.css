@@ -94,6 +94,9 @@ h2{
   font-weight: 600;
 }
 
+.random-phrases-div{
+  width: 400px;
+}
 
 #navbar {
   display: flex;
@@ -351,7 +354,7 @@ h2{
   }
   .nav-a{
     padding: 1.5vw;
-    font-size: 4cqw;
+    font-size: 3.5cqw;
   }
   .nav-list{
   width: 100%;
@@ -383,6 +386,13 @@ h2{
   font-size: 3vw;
 }
 
+.random-phrases-div{
+  width: 99vw;
+}
+
+.div-holder{
+  flex-direction: column;
+}
 
 }
 
