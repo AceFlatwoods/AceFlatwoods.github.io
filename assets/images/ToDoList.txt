@@ -6,7 +6,7 @@ RSS
 Updates page (Like, a section when pressing the "Showcake Vx.x" that's on the bottom of the page)
 Randomizer for blog pages
 
-
+REMEMBER TO UNCOMMENT THAT ONE PROJECT
 
 Future Changes (For when we learn JS):
 1.- Project menu with arrows, unsure of what this is called, kinda like a carrousel but one project tile at a time, you get it, we need to learn JS for this I believe
