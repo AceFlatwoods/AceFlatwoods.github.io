@@ -43,7 +43,9 @@ const randomPhrase = document.querySelector('[extraphrases="RANDOMPHRASE"]'); //
 
 // Some stuff borrowed from localizationHandler, finally understood it
 // The following it's just debugging and the initial phrase
-const randomPhraseNumber = Math.floor(Math.random() * 21) + 1; // We get a random number
+const arlengthen = phrasesenglish.length;
+const arlengthes = phrasesspanish.length;
+const randomPhraseNumber = Math.floor(Math.random() * arlengthen); // We get a random number, used to have a +1
 const selectedPhrase = phrasesenglish[randomPhraseNumber]; // We map that number to one of the values in our list
 console.log(randomPhraseNumber); //And two logs, which show up
 console.log(selectedPhrase);
@@ -61,14 +63,14 @@ link.forEach(el => {
             const audioEN = new Audio('assets/audio/JingleEN.mp3');
             audioEN.volume = 0.02;
             audioEN.play();
-            const randomPhraseNumber = Math.floor(Math.random() * 21) + 1; // Change this, remember it starts counting from [0]
+            const randomPhraseNumber = Math.floor(Math.random() * arlengthen); // Change this, remember it starts counting from [0]
             const selectedPhrase = phrasesenglish[randomPhraseNumber];
             randomPhrase.innerHTML = selectedPhrase; 
         }else{
             const audioES = new Audio('assets/audio/JingleES.mp3');
             audioES.volume = 0.01;
             audioES.play();
-            const randomPhraseNumber = Math.floor(Math.random() * 12) + 1;
+            const randomPhraseNumber = Math.floor(Math.random() * arlengthes);
             const selectedPhrase = phrasesspanish[randomPhraseNumber];
             randomPhrase.innerHTML = selectedPhrase; 
         }
